@@ -1,38 +1,52 @@
 <div align="center">
 
-# Hi, I'm Daniel 👋
+<img src="banner.svg" alt="Daniel: developer tools, mobile apps, backends" width="100%">
 
-**I build developer tools, mobile apps and backend services.**
-Python · Rust · Dart / Flutter · JavaScript / TypeScript · C
+<br><br>
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/QNX-000000?style=for-the-badge&logoColor=white" alt="QNX">
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+<img src="icons/python.svg" alt="Python" title="Python" width="48" height="48"> <img src="icons/rust.svg" alt="Rust" title="Rust" width="48" height="48"> <img src="icons/dart.svg" alt="Dart" title="Dart" width="48" height="48"> <img src="icons/flutter.svg" alt="Flutter" title="Flutter" width="48" height="48"> <img src="icons/typescript.svg" alt="TypeScript" title="TypeScript" width="48" height="48"> <img src="icons/javascript.svg" alt="JavaScript" title="JavaScript" width="48" height="48"> <img src="icons/react.svg" alt="React" title="React" width="48" height="48"> <img src="icons/supabase.svg" alt="Supabase" title="Supabase" width="48" height="48"> <img src="icons/c.svg" alt="C" title="C" width="48" height="48"> <img src="icons/csharp.svg" alt="C#" title="C#" width="48" height="48"> <img src="icons/linux.svg" alt="Linux" title="Linux" width="48" height="48"> <img src="icons/git.svg" alt="Git" title="Git" width="48" height="48"> <img src="icons/github.svg" alt="GitHub" title="GitHub" width="48" height="48">
 
 </div>
 
 ---
 
-## 🚀 Featured project
+## 🚀 Featured: qnx-doctor
 
-### [qnx-doctor](https://github.com/Dan-geeks/qnx-doctor)
-A host-side command-line tool that checks your **QNX SDP 8.0** shell, finds Linux-only code in C/C++ projects and rewrites Makefiles for `qcc`.
+<table>
+<tr>
+<td>
 
-- `qnx-doctor env` checks the SDP environment and prints the exact fix for each failure
-- `qnx-doctor scan` finds Linux-only code (epoll, inotify, `<linux/...>`, `/proc`) and suggests the QNX replacement
-- `qnx-doctor fix` rewrites Makefiles for the QNX toolchain
-- All 25 rules are **verified on a real QNX 8.0 target** (QEMU), not just copied from the docs
-- Entry in the **QNX Global Hackathon 2026** · [▶ Watch the demo](https://youtu.be/yRBFICF-6D8)
+**[qnx-doctor](https://github.com/Dan-geeks/qnx-doctor)** is a command-line tool that gets Linux code ready for **QNX 8.0**, the real-time OS used in cars, robots and medical devices.
+
+- 🩺 **`env`**: checks your QNX SDP shell and prints the exact fix for every failure
+- 🔎 **`scan`**: finds Linux-only code (epoll, inotify, `<linux/...>`, `/proc`) and gives the QNX replacement with a doc link
+- 🛠️ **`fix`**: rewrites Makefiles for the `qcc` toolchain
+- ✅ All **25 rules verified on a real QNX 8.0 target** (QEMU), not just copied from the docs
+- 🏆 Entry in the **QNX Global Hackathon 2026**
+
+[▶ Watch the demo](https://youtu.be/yRBFICF-6D8) · [Source on GitHub](https://github.com/Dan-geeks/qnx-doctor) · [Devpost entry](https://devpost.com/software/qnx-doctor-agdjs5)
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🛠️ Other public work
+## 🛠️ More public work
 
-| Project | What it is |
-|---|---|
-| [techtrustkenya](https://github.com/Dan-geeks/techtrustkenya) | React + Supabase marketplace with escrow and mobile-money (STK push) payments · [live site](https://dan-geeks.github.io/techtrustkenya/) |
-| [Daraja_pay](https://github.com/Dan-geeks/Daraja_pay) | DarajaPay CLI: trigger M-Pesa STK pushes and check payments from the terminal, with a built-in MCP server for AI agents |
-| [juamtaa-privacy-policy](https://github.com/Dan-geeks/juamtaa-privacy-policy) | Privacy policy site for the JuaMtaa Android app |
+| | Project | What it is |
+|---|---|---|
+| 🛒 | [techtrustkenya](https://github.com/Dan-geeks/techtrustkenya) | React + Supabase marketplace with escrow and mobile-money (STK push) payments · [live site](https://dan-geeks.github.io/techtrustkenya/) |
+| 💸 | [Daraja_pay](https://github.com/Dan-geeks/Daraja_pay) | DarajaPay CLI: trigger M-Pesa STK pushes and check payments from the terminal, with a built-in MCP server for AI agents |
+| 📱 | [juamtaa-privacy-policy](https://github.com/Dan-geeks/juamtaa-privacy-policy) | Privacy policy site for the JuaMtaa Android app |
+
+---
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dan-geeks/Dan-geeks/output/github-snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Dan-geeks/Dan-geeks/output/github-snake.svg">
+</picture>
+
+</div>
