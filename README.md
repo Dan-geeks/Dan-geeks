@@ -36,9 +36,3 @@ A host-side command-line tool that checks your **QNX SDP 8.0** shell, finds Linu
 | [techtrustkenya](https://github.com/Dan-geeks/techtrustkenya) | React + Supabase marketplace with escrow and mobile-money (STK push) payments · [live site](https://dan-geeks.github.io/techtrustkenya/) |
 | [Daraja_pay](https://github.com/Dan-geeks/Daraja_pay) | DarajaPay CLI: trigger M-Pesa STK pushes and check payments from the terminal, with a built-in MCP server for AI agents |
 | [juamtaa-privacy-policy](https://github.com/Dan-geeks/juamtaa-privacy-policy) | Privacy policy site for the JuaMtaa Android app |
-
----|---|
-| [techtrustkenya](https://github.com/Dan-geeks/techtrustkenya) | TypeScript web project |
-| [Daraja_pay](https://github.com/Dan-geeks/Daraja_pay) | M-Pesa Daraja payments integration |
-| [juamtaa-privacy-policy](https://github.com/Dan-geeks/juamtaa-privacy-policy) | Privacy policy site for the JuaMtaa Android app |
-| [deep-reseach](https://github.com/Dan-geeks/deep-reseach) | Python research tooling |
