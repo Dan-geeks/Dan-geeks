@@ -42,11 +42,3 @@ A host-side command-line tool that checks your **QNX SDP 8.0** shell, finds Linu
 | [Daraja_pay](https://github.com/Dan-geeks/Daraja_pay) | M-Pesa Daraja payments integration |
 | [juamtaa-privacy-policy](https://github.com/Dan-geeks/juamtaa-privacy-policy) | Privacy policy site for the JuaMtaa Android app |
 | [deep-reseach](https://github.com/Dan-geeks/deep-reseach) | Python research tooling |
-
----
-
-## 📊 GitHub activity
-
-<div align="center">
-<img src="./github-metrics.svg" alt="GitHub metrics" width="100%">
-</div>
