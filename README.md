@@ -32,6 +32,16 @@
 
 ---
 
+## 🧰 Working in large codebases
+
+| Where | What I did |
+|---|---|
+| [Impeccable](https://github.com/pbakaus/impeccable) (Rust engine) | Found that the shared HTTP parser accepted incomplete chunked uploads and malformed separators. Reproduced it, required CRLF delimiters and a complete trailer section, and added four regression tests. [Commit](https://github.com/Dan-geeks/impeccable/commit/ebdfd4fbf0e3e4039d44fa30d8ffadab6b9a257f) |
+| [openai/codex](https://github.com/openai/codex) (Rust, multi-crate) | Maintain a fork that adds saved accounts and auto-switching. Fixed refresh-token loss and account-switch races, and rebase on upstream regularly. |
+| [qnx-doctor](https://github.com/Dan-geeks/qnx-doctor) | Python + Rust CLI with 25 rules, each checked on a real QNX 8.0 target. |
+
+---
+
 ## 🛠️ More public work
 
 | | Project | What it is |
